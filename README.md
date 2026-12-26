@@ -22,7 +22,7 @@ Foco em **testes E2E e de API**, **pipelines de CI/CD** e **qualidade ágil** �
 - **[saucedemo-playwright-e2e](https://github.com/jsrian/saucedemo-playwright-e2e)** — Suíte E2E no SauceDemo (Playwright + TypeScript + POM + GitHub Actions).
 - **Suíte de Testes de API** *(Planejado)* — Validação automatizada de APIs REST e schemas (`Java + REST Assured` / `Playwright API`).
 - **[Gestflux](https://github.com/jsrian/Gestflux) E2E** *(Planejado)* — Testes de regressão e *smoke tests* na minha aplicação TypeScript.
-- 
+  
 ### 📫 Contato
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jsrian)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jsrian)
